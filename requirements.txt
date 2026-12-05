@@ -1,0 +1,5 @@
+pandas
+psycopg2-binary
+jinja2
+python-dotenv
+sqlalchemy
